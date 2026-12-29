@@ -2,12 +2,18 @@
 
 A thin, community-maintained DeepSeek Harness (DSH) plugin that bundles the `fde-mentor` Agent Skill. It adds no tools and makes no external requests; it only exposes the bundled Skill to DSH's local skill catalog.
 
+Current bundled Skill version: `2.1.0`.
+
 > This is a community project, not an official DeepSeek product.
 
 ## Install
 
 ```bash
+# DSH Web profile
 dsh plugin --profile web add github:xingxing-AI-WEB/dsh-fde-mentor
+
+# DSH Desktop app profile
+dsh plugin --profile desktop add github:xingxing-AI-WEB/dsh-fde-mentor
 ```
 
 Restart DeepSeek Harness after installation, start a new session, and ask:
@@ -23,15 +29,27 @@ Restart DeepSeek Harness after installation, start a new session, and ask:
 - Node.js: the DSH runtime that ships with the supported versions.
 - No build step is required; the runnable `lib/index.js` entry is committed.
 
+### Add from the DSH UI
+
+In **添加插件 / Add Plugin**, paste the GitHub repository URL:
+
+```text
+https://github.com/xingxing-AI-WEB/dsh-fde-mentor
+```
+
+Typing only `dsh-fde-mentor` into that dialog searches npm and will not find this GitHub-distributed package. If the plugin is already installed, do not add it again; use the installed-plugin list.
+
 ## What the bundled Skill does
 
 `fde-mentor` is an AI learning and project-walkthrough mentor. It supports three modes:
 
 - **Mode A — Zero-basis learning**: a four-gate, stage 0–15 route from environment and AI workflow through a small full-stack project.
-- **Mode B — Project walkthrough and optimization**: read-only by default; project checkup, local startup, architecture scan, module map, 11-part module walkthrough, and an evidence-based optimization roadmap.
-- **Mode C — Mixed/project-driven learning**: use the current project as teaching material and fill gaps with minimal micro-lessons.
+- **Mode B — Project walkthrough and optimization**: read-only by default; project checkup, local startup, three-step architecture analysis (2a five boxes, 2b one simplest request, 2c top-3 signals), module map, staged module walkthrough (6 base items + 5 advanced items), and an evidence-based optimization roadmap.
+- **Mode C — Mixed/project-driven learning**: use the current project as teaching material and fill gaps with minimal micro-lessons; stuck terminology triggers a short plain-language protection lesson before returning to the same chain.
 
 The Skill enforces one 15–30 minute task or section at a time, evidence-based acceptance, no fabricated paths or outputs, and company-rule-first safety. It also includes evidence levels L1/L2/L3, a start-level calibration path, and a demo/test bypass that never marks missing evidence as passed.
+
+Version 2.1.0 adds a project-mode plain-language layer: plain-language conclusion, real code/link location, up to two term translations, and 1–2 self-check questions per round. Stage 2 is split into 2a/2b/2c, stage 4 is layered into 6 base and 5 advanced items, and the full optimization scan is deferred to stage 3 or on demand.
 
 ## Package layout
 
@@ -66,7 +84,7 @@ Local validation produced the following DSH plugin-page result:
 
 ```text
 已安装插件
-dsh-fde-mentor  v2.0.0
+dsh-fde-mentor  v2.1.0
 包含的组件
 共 2 个 · 2 运行中
   dsh-fde-mentor                       运行中
@@ -93,14 +111,15 @@ Market indexes resync version information after a new GitHub Release. To publish
 
 1. Update `package.json` version and the Skill content.
 2. Commit and push to `main`.
-3. Create a matching GitHub Release tag, for example `v2.0.1`.
+3. Create a matching GitHub Release tag, for example `v2.1.1`.
 
-An installed DSH web profile does not silently upgrade this plugin on its own. Use your market/profile's upgrade flow. The public npm package currently named `dsh-plugin-updates` is a market change-note data package, not an automatic installer; this README therefore does not recommend it as one.
+An installed DSH profile does not silently upgrade this plugin on its own. Use your market/profile's upgrade flow. The public npm package currently named `dsh-plugin-updates` is a market change-note data package, not an automatic installer; this README therefore does not recommend it as one.
 
 ## Uninstall
 
 ```bash
 dsh plugin --profile web remove dsh-fde-mentor
+dsh plugin --profile desktop remove dsh-fde-mentor
 ```
 
 Restart DSH afterwards.

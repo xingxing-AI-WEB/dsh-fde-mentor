@@ -1,7 +1,7 @@
 {
   "name": "dsh-fde-mentor",
-  "version": "2.0.0",
-  "description": "FDE learning and project-walkthrough Skill bundle for DeepSeek Harness: zero-to-FDE learning, project module walkthrough, and evidence-driven optimization.",
+  "version": "2.1.0",
+  "description": "FDE learning and project-walkthrough Skill bundle for DeepSeek Harness: zero-to-FDE learning, plain-language staged module walkthrough, and evidence-driven optimization.",
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
