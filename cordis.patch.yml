@@ -1,0 +1,24 @@
+# dsh-fde-mentor bundle patch.
+# The package is a thin carrier: one no-op plugin row plus a local skill provider.
+- insert:
+    - id: dsh-fde-mentor
+      name: dsh-fde-mentor
+      config: {}
+- insert:
+    # Use a unique id: DSH's base profile already ships a `skill-filesystem` row.
+    - id: dsh-fde-mentor-skill-filesystem
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: dsh-fde-mentor
+        includeDefaultRoots: false
+        # DSH 0.2.1's filesystem provider expects local paths (node:path.resolve),
+        # not file URLs, so resolve this package from the profile base URL and
+        # append its bundled skills directory. This follows the install location.
+        customSkillDirs:
+          - !!js |
+            process.getBuiltinModule('node:path').join(
+              process.getBuiltinModule('node:path').dirname(
+                process.getBuiltinModule('node:module').createRequire(ctx.baseUrl).resolve('dsh-fde-mentor/package.json')
+              ),
+              'skills'
+            )

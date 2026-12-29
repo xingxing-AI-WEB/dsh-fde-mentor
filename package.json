@@ -1,0 +1,44 @@
+{
+  "name": "dsh-fde-mentor",
+  "version": "2.0.0",
+  "description": "FDE learning and project-walkthrough Skill bundle for DeepSeek Harness: zero-to-FDE learning, project module walkthrough, and evidence-driven optimization.",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xingxing-AI-WEB",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skill",
+    "fde",
+    "learning"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xingxing-AI-WEB/dsh-fde-mentor"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh": ">=0.1.2"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js"
+  }
+}
