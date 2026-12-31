@@ -1,0 +1,22 @@
+{
+  "name": "dsh-fde-mentor",
+  "version": "2.4.0",
+  "description": "FDE Mentor bundle: one main learning/project skill, 12 content sub-skills, and 33 domain micro-modules.",
+  "contributes": {
+    "skills": [
+      "fde-mentor",
+      "fde-product-daily",
+      "fde-product-arch",
+      "fde-product-growth",
+      "fde-news-ai",
+      "fde-news-company",
+      "fde-github-picks",
+      "fde-github-eval",
+      "fde-github-reading",
+      "fde-llm-workflow-cases",
+      "fde-llm-workflow-replicate",
+      "fde-tech-explain",
+      "fde-tech-teardown"
+    ]
+  }
+}

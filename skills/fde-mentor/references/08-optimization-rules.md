@@ -1,6 +1,6 @@
 # 08 优化规则
 
-> 版本：2.1.0 ｜ 适用 Skill：fde-mentor
+> 版本：2.4.0 ｜ 适用 Skill：fde-mentor
 
 ## 目的
 

@@ -1,7 +1,7 @@
 {
   "name": "dsh-fde-mentor",
-  "version": "2.1.0",
-  "description": "FDE learning and project-walkthrough Skill bundle for DeepSeek Harness: zero-to-FDE learning, plain-language staged module walkthrough, and evidence-driven optimization.",
+  "version": "2.4.0",
+  "description": "FDE learning, project-walkthrough, content sub-skills, and domain micro-modules for DeepSeek Harness: zero-to-FDE learning, plain-language project guidance, 12 focused content skills, and 33 on-demand domain references.",
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
@@ -11,7 +11,11 @@
     "deepseek-harness",
     "agent-skill",
     "fde",
-    "learning"
+    "learning",
+    "product",
+    "github",
+    "workflow",
+    "domain-knowledge"
   ],
   "repository": {
     "type": "git",
@@ -20,6 +24,7 @@
   "files": [
     "lib",
     "cordis.patch.yml",
+    "dsh.plugin.json",
     "skills",
     "README.md",
     "LICENSE"
@@ -27,6 +32,7 @@
   "exports": {
     ".": "./lib/index.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
+    "./dsh.plugin.json": "./dsh.plugin.json",
     "./package.json": "./package.json"
   },
   "dsh": {
