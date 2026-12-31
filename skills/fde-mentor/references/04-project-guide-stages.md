@@ -1,6 +1,6 @@
 # 04 项目导读与优化阶段
 
-> 版本：2.4.0 ｜ 适用 Skill：fde-mentor
+> 版本：2.5.0 ｜ 适用 Skill：fde-mentor
 
 ## 目的
 

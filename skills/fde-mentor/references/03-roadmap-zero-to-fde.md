@@ -1,6 +1,6 @@
 # 03 零基础到 FDE 路线
 
-> 版本：2.4.0 ｜ 适用 Skill：fde-mentor
+> 版本：2.5.0 ｜ 适用 Skill：fde-mentor
 
 ## 目的
 
@@ -37,13 +37,14 @@ FDE 不是入门岗位，0 基础必须先通过第一关全栈底座。模式 B
 | 第四关 各领域业务流程 | 11 到 13 | 场景卡、现状流程、断点、最小技术介入、指标 | 流程断点表；最小介入方案；基线和验证记录。 |
 | 毕业项目 | 14 到 15 | Discovery、Build、Eval、Delivery | 端到端交付包、演示、评测、复盘和答辩记录。 |
 
-### 领域微模块挂接（2.4.0）
+### 领域微模块挂接（2.5.0）
 
 - 第一关：`foundation-*`、`frontend-*`、`backend-api-json`、`database-sql-modeling`、`network-http-dns`、`server-linux-docker`、`ai-llm-api-prompt`。
 - 第二关：`backend-auth-validation`、`backend-data-cache-queue`、`server-deploy-cicd`、`server-cloud-monitor`、`frontend-engineering-perf`、`ai-rag-tool`、`security-ai-review`；大数据从 `bigdata-batch-stream` 开始。
 - 第三关：`backend-observability-arch`、`database-index-tx`、`network-troubleshooting`、`frontend-framework-state`。
 - 第四关：`product-requirement-flow`、`product-metrics-delivery`、`bigdata-etl-warehouse`、`bigdata-eco-tradeoff`、`ai-agent-workflow`、`ai-eval-guardrail`。
 - 每个任务只读 1 个 `references/domains` 文件、1 个小节；不一次展开多个文件。
+- 每关/项目任务验收后按知识沉淀协议用 2–3 句话复述并沉淀；未通过只记待补证，不写正式卡。
 
 ### 阶段 0 到 15 表
 

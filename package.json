@@ -1,7 +1,7 @@
 {
   "name": "dsh-fde-mentor",
-  "version": "2.4.0",
-  "description": "FDE learning, project-walkthrough, content sub-skills, and domain micro-modules for DeepSeek Harness: zero-to-FDE learning, plain-language project guidance, 12 focused content skills, and 33 on-demand domain references.",
+  "version": "2.5.0",
+  "description": "FDE learning, project-walkthrough, content sub-skills, knowledge capture, and domain micro-modules for DeepSeek Harness: zero-to-FDE learning, plain-language project guidance, 12 focused content skills, one knowledge-capture skill with Obsidian-friendly templates, and 33 on-demand domain references.",
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
@@ -15,7 +15,9 @@
     "product",
     "github",
     "workflow",
-    "domain-knowledge"
+    "domain-knowledge",
+    "knowledge-base",
+    "obsidian"
   ],
   "repository": {
     "type": "git",
