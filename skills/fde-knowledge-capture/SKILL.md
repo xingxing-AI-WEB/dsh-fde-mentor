@@ -1,7 +1,7 @@
 ---
 name: fde-knowledge-capture
 description: "当学习任务或项目任务通过验收后，需要沉淀知识卡、更新知识库、接入 Obsidian、复盘抽卡、检索已有知识时使用。负责读取知识库路径、检查验收/复述闸门、按模板写入或更新卡片、维护 index/glossary、保留 [[wikilinks]]；未通过只记待补证。触发词：沉淀知识、记到知识库、存到 Obsidian、复盘知识卡、查我的知识库、更新索引、这张卡记一下、项目踩坑记录。"
-version: "2.5.0"
+version: "2.5.1"
 license: "MIT"
 triggers:
   - "沉淀知识"

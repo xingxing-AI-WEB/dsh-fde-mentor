@@ -1,6 +1,6 @@
 # 10 验收、安全与复盘
 
-> 版本：2.5.0 ｜ 适用 Skill：fde-mentor
+> 版本：2.5.1 ｜ 适用 Skill：fde-mentor
 
 ## 目的
 

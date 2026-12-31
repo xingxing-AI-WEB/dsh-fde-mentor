@@ -1,33 +1,46 @@
 {
   "name": "dsh-fde-mentor",
-  "version": "2.5.0",
-  "description": "FDE learning, project-walkthrough, content sub-skills, knowledge capture, and domain micro-modules for DeepSeek Harness: zero-to-FDE learning, plain-language project guidance, 12 focused content skills, one knowledge-capture skill with Obsidian-friendly templates, and 33 on-demand domain references.",
+  "version": "2.5.1",
+  "description": "DeepSeek Harness 插件：面向 FDE 的零基础学习与项目导读，一次一个 15–30 分钟单步任务和证据验收；内置 12 个内容子技能、1 个 Obsidian 知识沉淀子技能和 33 个按需领域模块。",
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
-  "author": "xingxing-AI-WEB",
+  "author": "xingxing-web",
+  "homepage": "https://github.com/xingxing-AI-WEB/dsh-fde-mentor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xingxing-AI-WEB/dsh-fde-mentor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xingxing-AI-WEB/dsh-fde-mentor/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
-    "agent-skill",
+    "dsh",
     "fde",
+    "agent-skill",
+    "skill",
+    "obsidian",
+    "knowledge-base",
     "learning",
+    "project-guide",
+    "ai-agent",
+    "developer-tools",
     "product",
     "github",
     "workflow",
-    "domain-knowledge",
-    "knowledge-base",
-    "obsidian"
+    "domain-knowledge"
   ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/xingxing-AI-WEB/dsh-fde-mentor"
-  },
   "files": [
     "lib",
+    "skills",
     "cordis.patch.yml",
     "dsh.plugin.json",
-    "skills",
     "README.md",
     "LICENSE"
   ],

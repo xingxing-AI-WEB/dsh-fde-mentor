@@ -1,7 +1,7 @@
 ---
 name: fde-github-picks
 description: "当学员想按当前阶段找 GitHub 学习项目时使用：1–2 个项目，说明解决什么问题、适合阶段、先看哪些目录、能学什么、最小 15–30 分钟动作、依赖与许可证提醒、待联网核实项。触发词：推荐 GitHub 项目、我现在适合看什么开源项目、GitHub 学什么、找个练手项目。"
-version: "2.5.0"
+version: "2.5.1"
 license: "MIT"
 triggers:
   - "推荐GitHub项目"

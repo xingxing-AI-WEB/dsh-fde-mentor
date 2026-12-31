@@ -1,7 +1,7 @@
 {
   "name": "dsh-fde-mentor",
-  "version": "2.5.0",
-  "description": "FDE Mentor bundle: one main learning/project skill, 12 content sub-skills, one knowledge-capture sub-skill, and 33 domain micro-modules.",
+  "version": "2.5.1",
+  "description": "FDE Mentor：面向 FDE 的零基础学习、项目导读、内容子技能、Obsidian 知识沉淀和领域微模块。",
   "contributes": {
     "skills": [
       "fde-mentor",

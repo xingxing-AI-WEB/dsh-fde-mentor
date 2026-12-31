@@ -1,6 +1,6 @@
 # 06 项目模块主逻辑方法
 
-> 版本：2.5.0 ｜ 适用 Skill：fde-mentor
+> 版本：2.5.1 ｜ 适用 Skill：fde-mentor
 
 ## 目的
 

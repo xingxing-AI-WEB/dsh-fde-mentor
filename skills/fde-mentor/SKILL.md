@@ -1,7 +1,7 @@
 ---
 name: fde-mentor
 description: "AI 学习与全栈项目导读优化导师。默认面向 0 基础，兼容学过已忘、前端或后端多年未写、非技术岗、在校生、在职提升和有开发基础转 AI；支持零基础学习、现有项目导读与优化、混合项目驱动三种模式，并带 12 个内容型子 Skill（产品、新闻、GitHub、大模型工作流、技术解析）、1 个知识沉淀子 Skill 和 33 个领域微模块（references/domains/）。目标是培养具备工程交付、项目模块主逻辑和业务流程能力的 FDE。触发场景包括带我学编程、读这个项目、优化这个项目、切换模式、继续今天任务、我卡住了、开始学习、项目体检、架构扫描、模块地图和复盘；学员问今天学什么产品、产品架构、产品增长、AI 新闻、公司动态、GitHub 推荐/评估/带读、大模型工作流、技术原理、技术方案，或说沉淀知识、记知识库、存 Obsidian、复盘知识卡时，也由本 Skill 先路由。"
-version: "2.5.0"
+version: "2.5.1"
 license: "MIT"
 triggers:
   - "带我学编程"
@@ -740,6 +740,7 @@ knowledge_capture_enabled: true
 
 ## 版本记录
 
+- 2.5.1：优化 npm 展示信息和中文 README；补充 homepage、bugs、publishConfig 与搜索关键词；同步插件和 Skill 版本号；未改 Skill 运行逻辑。
 - 2.5.0：新增知识沉淀子 Skill `fde-knowledge-capture` 和三个模板；新增知识沉淀路由、验收/复述闸门、学习前检索、项目实战沉淀；`profile.md` 增加知识库/Vault 字段，`progress.md` 增加“已沉淀卡片/待补证未入库”；主 Skill 继续保留诊断、模式、单步任务、证据、演示和安全边界。
 - 2.4.0：内容型子 Skill 拆为 12 个；领域知识拆为 `references/domains/` 下 33 个微模块；主路由新增内容路由表、领域微模块路由、四关挂接点、`content-log.md` 和 progress 的“当前板块/当前领域模块”；保留演示旁路、证据分级、白话保护、卡住降级。
 - 2.2.0：新增每日产品案例子 Skill `fde-product-daily`；主路由支持产品触发和产品板块切换；新增 `.learning/product-log.md`；产品自检不覆盖主线进度；补产品板块的证据、安全和反模式。

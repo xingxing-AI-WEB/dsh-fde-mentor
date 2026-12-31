@@ -1,7 +1,7 @@
 ---
 name: fde-product-daily
 description: "当学员想每天用 15–30 分钟认识一个不同领域的产品概览时使用：跨领域轮换、人话介绍、3–5 个演进节点、为什么今天学、与当前阶段的迁移动作。触发词：今天学什么产品、每日产品、产品概览、每天学一个产品、换一个领域的产品。只做产品概览；要拆业务/技术架构转 fde-product-arch，要拆成功/营销运营/公司决策转 fde-product-growth。"
-version: "2.5.0"
+version: "2.5.1"
 license: "MIT"
 triggers:
   - "今天学什么产品"
